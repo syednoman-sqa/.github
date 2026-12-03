@@ -12,7 +12,7 @@ This organization is where I keep my software testing practice projects. I am bu
 ## Projects
 | Project | What it is | Status |
 |---|---|---|
-| [saucedemo-manual-testing](https://github.com/syednoman-sql/saucedemo-manual-testing) | Manual testing of the SauceDemo online store: 35 test cases, 4 bug reports and a summary report | Done |
+| [saucedemo-manual-testing](https://github.com/syednoman-sqa/saucedemo-manual-testing) | Manual testing of the SauceDemo online store: 35 test cases, 4 bug reports and a summary report | Done |
 | Postman API testing | Testing a public REST API with Postman collections and test scripts | In progress |
 | UI test automation | A small JavaScript automation project with the Page Object Model | Planned |
 
